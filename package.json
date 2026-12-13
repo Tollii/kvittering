@@ -27,7 +27,7 @@
     "@typesafe-ai/sdk": "^0.7.0",
     "ai": "^7.0.152",
     "better-auth": "1.6.33",
-    "convex": "^1.47.0",
+    "convex": "^1.51.2",
     "convex-helpers": "^0.1.129",
     "decode-uri-component": "^0.5.1",
     "expo": "~57.0.33",
